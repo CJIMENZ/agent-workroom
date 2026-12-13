@@ -51,6 +51,12 @@ Run `python -B workroom.py --context 38`. The brief takes all 38 characters. The
 
 > Read AGENTS.md and run `python -B -m unittest -v`. Add a fictional venue with a roof and only six seats. Make it an optional first proposal. Test that the checker rejects it for eight guests and the recorder withholds a recommendation. Preserve the default run, deadlines and credit accounting. Run the suite again and show both the new outcome and the result of `python -B workroom.py --stuck check`. Keep every role local and deterministic.
 
+## Learn with AI Coffee Shop
+
+[Building Bots & Agents](https://www.aicoffeeshop.dev/learn#module-11) · Follow the planner, checker and recorder as they revise a recommendation. [Practice exercise](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md#module-11).
+
+For coaching or a custom build, [work with CJ](https://cjimenz.github.io/CJIMENZ/work-with-me/?from=profile).
+
 ---
 
-[MIT license](LICENSE) · [More lessons and coaching](https://cjimenz.github.io/CJIMENZ/start/)
+[MIT license](LICENSE) · [Explore more projects](https://cjimenz.github.io/CJIMENZ/start/)
